@@ -1,0 +1,60 @@
+{
+  "_note": "Synthetic fixture. Companies, descriptions and domains are invented and use the reserved .example TLD.",
+  "companies": [
+    {
+      "domain": "northwind-freight.example",
+      "company_name": "Northwind Freight Software",
+      "hq_city": "Rotterdam",
+      "hq_country": "Netherlands",
+      "employee_band": "51-200",
+      "description": "Freight and shipping software for regional carriers.",
+      "source_type": "synthetic fixture",
+      "source_ref": "data/fixtures/companies.json",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "domain": "harbor-analytics.example",
+      "company_name": "Harbor Analytics",
+      "hq_city": "Lisbon",
+      "hq_country": "Portugal",
+      "employee_band": "11-50",
+      "description": "Data and analytics services for small retailers.",
+      "source_type": "synthetic fixture",
+      "source_ref": "data/fixtures/companies.json",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "domain": "brightcart.example",
+      "company_name": "BrightCart",
+      "hq_city": "Austin",
+      "hq_country": "United States",
+      "employee_band": "201-500",
+      "description": "E-commerce platform for independent retail stores.",
+      "source_type": "synthetic fixture",
+      "source_ref": "data/fixtures/companies.json",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "domain": "quietmeadow-labs.example",
+      "company_name": "Quiet Meadow Labs",
+      "hq_city": "Dhaka",
+      "hq_country": "Bangladesh",
+      "employee_band": "1-10",
+      "description": "Experimental craft projects.",
+      "source_type": "synthetic fixture",
+      "source_ref": "data/fixtures/companies.json",
+      "retrieved_on": "2026-12-08"
+    },
+    {
+      "domain": "oakline-supply.example",
+      "company_name": "Oakline Supply Chain",
+      "hq_city": "Leeds",
+      "hq_country": "United Kingdom",
+      "employee_band": "51-200",
+      "description": "Supply chain planning tools for manufacturers.",
+      "source_type": "synthetic fixture",
+      "source_ref": "data/fixtures/companies.json",
+      "retrieved_on": "2026-12-08"
+    }
+  ]
+}
